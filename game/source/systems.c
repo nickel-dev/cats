@@ -19,7 +19,7 @@ static struct { vec3f_t pos, rot; } camera = {
 vec3f_t start_rot = { 0 };
 vec2f_t start_pos = { 0 };
 bool hold_mouse_button = false;
-float sensitivity = 60.0f;
+float sensitivity = 200.0f;
 
 struct chunk {
 	uint8_t blocks[CHUNK_WIDTH][CHUNK_HEIGHT][CHUNK_WIDTH];
@@ -117,7 +117,7 @@ init(void) {
 		.width = 1280,
 		.height = 720,
 		.window_flags = OS_WINDOW_CENTERED,
-		.vsync = true
+		.vsync = false
 	};
 }
 
@@ -194,6 +194,7 @@ update(os_event_t *event, float dt) {
 
 	//entity_components_each((component_t[]) { 0 }, 1, NULL);
 	render_draw_mesh(&chunk.mesh, vec4f_scalar(1.0f), false);
+	LOG_INFO("%f", dt);
 }
 
 CATS_API void

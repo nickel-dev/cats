@@ -12,7 +12,7 @@ enum {
 	RUNTIME_ERROR_SOUND_ENGINE
 };
 
-static float _delta_time, _last_time, _current_time;
+static float _delta_time, _last_time, _current_time, _time_scale = 1.0f; // @todo: _time_scale
 
 static runtime_descriptor_t(*_game_init)(void);
 static void (*_game_start)(void);
@@ -92,8 +92,10 @@ main(int argc, char **argv) {
 
 		// Calculating delta time
 		_current_time = os_time();
-		_delta_time = _current_time - _last_time;
+		_delta_time = (_current_time - _last_time) * _time_scale;
 		_last_time = _current_time;
+		if (_delta_time < 0.005f)
+			_delta_time = 0.005f;
 
 		// Updating the game.
 		_game_update(&event, _delta_time);

@@ -141,6 +141,10 @@ entity_components_each(component_t *components, uint32_t count, void (*cb)(entit
 	if (!components) return;
 	uint32_t small_id = 0;
 	component_pool_t *small = _pools + components[0];
+	if (!small) {
+		LOG_WARN("Component pools are NULL.");
+		return;
+	}
 	for (uint32_t i = 1; i < count; ++i) {
 		if (_pools[components[i]].count < small->count) {
 			small = _pools + components[i];

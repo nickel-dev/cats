@@ -1,7 +1,0 @@
-﻿C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(498,5): warning MSB8004: Intermediate Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Intermediate Directory.
-C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(499,5): warning MSB8004: Output Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Output Directory.
-  main.c
-C:\Users\Daniel\source\repos\cats\church\source\main.c(72,93): warning C4244: 'function': conversion from 'double' to 'float', possible loss of data
-C:\Users\Daniel\source\repos\cats\church\source\main.c(73,93): warning C4244: 'function': conversion from 'double' to 'float', possible loss of data
-C:\Users\Daniel\source\repos\cats\church\source\main.c(74,93): warning C4244: 'function': conversion from 'double' to 'float', possible loss of data
-  church.vcxproj -> C:\Users\Daniel\source\repos\cats\build\Debug-x64\runtime.exe
