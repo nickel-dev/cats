@@ -1,6 +1,21 @@
 ﻿C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(498,5): warning MSB8004: Intermediate Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Intermediate Directory.
 C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(499,5): warning MSB8004: Output Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Output Directory.
-  _config.c
   systems.c
-  Generating Code...
+C:\Users\Daniel\source\repos\cats\game\source\systems.c(98,122): warning C4244: 'initializing': conversion from 'int32_t' to 'float', possible loss of data
+C:\Users\Daniel\source\repos\cats\game\source\systems.c(99,110): warning C4244: 'initializing': conversion from 'int32_t' to 'float', possible loss of data
+C:\Users\Daniel\source\repos\cats\game\source\systems.c(100,123): warning C4244: 'initializing': conversion from 'int32_t' to 'float', possible loss of data
+C:\Users\Daniel\source\repos\cats\game\source\systems.c(101,108): warning C4244: 'initializing': conversion from 'int32_t' to 'float', possible loss of data
+C:\Users\Daniel\source\repos\cats\game\source\systems.c(102,123): warning C4244: 'initializing': conversion from 'int32_t' to 'float', possible loss of data
+C:\Users\Daniel\source\repos\cats\game\source\systems.c(103,108): warning C4244: 'initializing': conversion from 'int32_t' to 'float', possible loss of data
+C:\Users\Daniel\source\repos\cats\game\source\systems.c(133,23): warning C4013: 'rand' undefined; assuming extern returning int
+C:\Users\Daniel\source\repos\cats\game\source\systems.c(154,41): warning C4244: 'function': conversion from 'double' to 'float', possible loss of data
+C:\Users\Daniel\source\repos\cats\game\source\systems.c(154,74): warning C4244: 'function': conversion from 'double' to 'float', possible loss of data
+C:\Users\Daniel\source\repos\cats\game\source\systems.c(155,33): warning C4244: 'function': conversion from 'double' to 'float', possible loss of data
+C:\Users\Daniel\source\repos\cats\game\source\systems.c(156,41): warning C4244: 'function': conversion from 'double' to 'float', possible loss of data
+C:\Users\Daniel\source\repos\cats\game\source\systems.c(156,74): warning C4244: 'function': conversion from 'double' to 'float', possible loss of data
+C:\Users\Daniel\source\repos\cats\game\source\systems.c(177,92): warning C4244: 'function': conversion from 'double' to 'float', possible loss of data
+C:\Users\Daniel\source\repos\cats\game\source\systems.c(178,92): warning C4244: 'function': conversion from 'double' to 'float', possible loss of data
+C:\Users\Daniel\source\repos\cats\game\source\systems.c(179,92): warning C4244: 'function': conversion from 'double' to 'float', possible loss of data
+C:\Users\Daniel\source\repos\cats\game\source\systems.c(188,3): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\Daniel\source\repos\cats\game\source\systems.c(192,3): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
   game.vcxproj -> C:\Users\Daniel\source\repos\cats\build\Debug-x64\game.dll

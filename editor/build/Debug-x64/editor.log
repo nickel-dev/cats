@@ -7,30 +7,30 @@ C:\Users\Daniel\source\repos\cats\editor\source\main.c(151,75): warning C4244: '
 C:\Users\Daniel\source\repos\cats\editor\source\main.c(172,93): warning C4244: 'function': conversion from 'double' to 'float', possible loss of data
 C:\Users\Daniel\source\repos\cats\editor\source\main.c(173,93): warning C4244: 'function': conversion from 'double' to 'float', possible loss of data
 C:\Users\Daniel\source\repos\cats\editor\source\main.c(174,93): warning C4244: 'function': conversion from 'double' to 'float', possible loss of data
-C:\Users\Daniel\source\repos\cats\editor\source\main.c(182,4): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-C:\Users\Daniel\source\repos\cats\editor\source\main.c(186,4): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-C:\Users\Daniel\source\repos\cats\editor\source\main.c(195,75): warning C4244: 'function': conversion from 'int' to 'float', possible loss of data
-C:\Users\Daniel\source\repos\cats\editor\source\main.c(195,92): warning C4244: 'function': conversion from 'int' to 'float', possible loss of data
-C:\Users\Daniel\source\repos\cats\editor\source\main.c(195,110): warning C4244: 'function': conversion from 'int' to 'float', possible loss of data
-C:\Users\Daniel\source\repos\cats\editor\source\main.c(195,129): warning C4244: 'function': conversion from 'int' to 'float', possible loss of data
-C:\Users\Daniel\source\repos\cats\editor\source\main.c(201,58): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-C:\Users\Daniel\source\repos\cats\editor\source\main.c(207,55): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-C:\Users\Daniel\source\repos\cats\editor\source\main.c(208,58): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-C:\Users\Daniel\source\repos\cats\editor\source\main.c(218,55): warning C4047: 'function': 'float *' differs in levels of indirection from 'float (*)[4]'
-C:\Users\Daniel\source\repos\cats\editor\source\main.c(218,48): warning C4024: 'igInputFloat': different types for formal and actual parameter 2
-C:\Users\Daniel\source\repos\cats\editor\source\main.c(221,56): warning C4047: 'function': 'float *' differs in levels of indirection from 'float (*)[4]'
-C:\Users\Daniel\source\repos\cats\editor\source\main.c(221,49): warning C4024: 'igInputFloat2': different types for formal and actual parameter 2
-C:\Users\Daniel\source\repos\cats\editor\source\main.c(224,56): warning C4047: 'function': 'float *' differs in levels of indirection from 'float (*)[4]'
-C:\Users\Daniel\source\repos\cats\editor\source\main.c(224,49): warning C4024: 'igInputFloat3': different types for formal and actual parameter 2
-C:\Users\Daniel\source\repos\cats\editor\source\main.c(227,56): warning C4047: 'function': 'float *' differs in levels of indirection from 'float (*)[4]'
-C:\Users\Daniel\source\repos\cats\editor\source\main.c(227,49): warning C4024: 'igInputFloat4': different types for formal and actual parameter 2
-C:\Users\Daniel\source\repos\cats\editor\source\main.c(241,63): warning C4047: 'function': 'float *' differs in levels of indirection from 'float (*)[4]'
-C:\Users\Daniel\source\repos\cats\editor\source\main.c(241,56): warning C4024: 'igInputFloat': different types for formal and actual parameter 2
-C:\Users\Daniel\source\repos\cats\editor\source\main.c(244,64): warning C4047: 'function': 'float *' differs in levels of indirection from 'float (*)[4]'
-C:\Users\Daniel\source\repos\cats\editor\source\main.c(244,57): warning C4024: 'igInputFloat2': different types for formal and actual parameter 2
-C:\Users\Daniel\source\repos\cats\editor\source\main.c(247,64): warning C4047: 'function': 'float *' differs in levels of indirection from 'float (*)[4]'
-C:\Users\Daniel\source\repos\cats\editor\source\main.c(247,57): warning C4024: 'igInputFloat3': different types for formal and actual parameter 2
-C:\Users\Daniel\source\repos\cats\editor\source\main.c(250,64): warning C4047: 'function': 'float *' differs in levels of indirection from 'float (*)[4]'
-C:\Users\Daniel\source\repos\cats\editor\source\main.c(250,57): warning C4024: 'igInputFloat4': different types for formal and actual parameter 2
+C:\Users\Daniel\source\repos\cats\editor\source\main.c(183,4): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\Daniel\source\repos\cats\editor\source\main.c(187,4): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\Daniel\source\repos\cats\editor\source\main.c(196,75): warning C4244: 'function': conversion from 'int' to 'float', possible loss of data
+C:\Users\Daniel\source\repos\cats\editor\source\main.c(196,92): warning C4244: 'function': conversion from 'int' to 'float', possible loss of data
+C:\Users\Daniel\source\repos\cats\editor\source\main.c(196,110): warning C4244: 'function': conversion from 'int' to 'float', possible loss of data
+C:\Users\Daniel\source\repos\cats\editor\source\main.c(196,129): warning C4244: 'function': conversion from 'int' to 'float', possible loss of data
+C:\Users\Daniel\source\repos\cats\editor\source\main.c(202,58): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\Daniel\source\repos\cats\editor\source\main.c(208,55): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\Daniel\source\repos\cats\editor\source\main.c(209,58): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\Daniel\source\repos\cats\editor\source\main.c(219,55): warning C4047: 'function': 'float *' differs in levels of indirection from 'float (*)[4]'
+C:\Users\Daniel\source\repos\cats\editor\source\main.c(219,48): warning C4024: 'igInputFloat': different types for formal and actual parameter 2
+C:\Users\Daniel\source\repos\cats\editor\source\main.c(222,56): warning C4047: 'function': 'float *' differs in levels of indirection from 'float (*)[4]'
+C:\Users\Daniel\source\repos\cats\editor\source\main.c(222,49): warning C4024: 'igInputFloat2': different types for formal and actual parameter 2
+C:\Users\Daniel\source\repos\cats\editor\source\main.c(225,56): warning C4047: 'function': 'float *' differs in levels of indirection from 'float (*)[4]'
+C:\Users\Daniel\source\repos\cats\editor\source\main.c(225,49): warning C4024: 'igInputFloat3': different types for formal and actual parameter 2
+C:\Users\Daniel\source\repos\cats\editor\source\main.c(228,56): warning C4047: 'function': 'float *' differs in levels of indirection from 'float (*)[4]'
+C:\Users\Daniel\source\repos\cats\editor\source\main.c(228,49): warning C4024: 'igInputFloat4': different types for formal and actual parameter 2
+C:\Users\Daniel\source\repos\cats\editor\source\main.c(242,63): warning C4047: 'function': 'float *' differs in levels of indirection from 'float (*)[4]'
+C:\Users\Daniel\source\repos\cats\editor\source\main.c(242,56): warning C4024: 'igInputFloat': different types for formal and actual parameter 2
+C:\Users\Daniel\source\repos\cats\editor\source\main.c(245,64): warning C4047: 'function': 'float *' differs in levels of indirection from 'float (*)[4]'
+C:\Users\Daniel\source\repos\cats\editor\source\main.c(245,57): warning C4024: 'igInputFloat2': different types for formal and actual parameter 2
+C:\Users\Daniel\source\repos\cats\editor\source\main.c(248,64): warning C4047: 'function': 'float *' differs in levels of indirection from 'float (*)[4]'
+C:\Users\Daniel\source\repos\cats\editor\source\main.c(248,57): warning C4024: 'igInputFloat3': different types for formal and actual parameter 2
+C:\Users\Daniel\source\repos\cats\editor\source\main.c(251,64): warning C4047: 'function': 'float *' differs in levels of indirection from 'float (*)[4]'
+C:\Users\Daniel\source\repos\cats\editor\source\main.c(251,57): warning C4024: 'igInputFloat4': different types for formal and actual parameter 2
 C:\Users\Daniel\source\repos\cats\editor\source\main.c(111,25): warning C4101: 'vl': unreferenced local variable
   editor.vcxproj -> C:\Users\Daniel\source\repos\cats\build\Debug-x64\editor.exe

@@ -409,6 +409,7 @@ render_mesh_create(uint32_t vertex_count, uint32_t index_count) {
 	m.indices = malloc(index_count * sizeof(uint32_t));
 	if (!m.indices)
 		LOG_ERROR("Failed to allocate mesh index array. Size: %llu", index_count * sizeof(uint32_t));
+	m.valid = true;
 	return m;
 }
 
@@ -427,6 +428,7 @@ _process_node(const struct aiScene *scene) {
 	}
 
 	mesh = render_mesh_create(ai_mesh->mNumVertices, index_count);
+	mesh.valid = false;
 
 	// Vertices
 	for (uint32_t i = 0; i < ai_mesh->mNumVertices; i++) {
@@ -513,6 +515,25 @@ render_mesh_push_index(render_mesh_t *mesh, uint32_t index) {
 	} else
 		LOG_WARN("Mesh does not have enough indices allocated.");
 }
+
+CATS_API void
+render_mesh_push_vertices(render_mesh_t *mesh, render_vertex_t *vertices, uint32_t count) {
+	if (mesh->curr_vertex + count - 1 < mesh->vertex_count) {
+		memcpy(mesh->vertices + mesh->curr_vertex, vertices, sizeof(render_vertex_t) * count);
+		mesh->curr_vertex += count;
+	} else
+		LOG_WARN("Mesh does not have enough vertices allocated.");
+}
+
+CATS_API void
+render_mesh_push_indices(render_mesh_t *mesh, uint32_t *indices, uint32_t count) {
+	if (mesh->curr_index + count - 1 < mesh->index_count) {
+		memcpy(mesh->indices + mesh->curr_index, indices, sizeof(uint32_t) * count);
+		mesh->curr_index += count;
+	} else
+		LOG_WARN("Mesh does not have enough indices allocated.");
+}
+
 
 CATS_API bool
 render_mesh_compile(render_mesh_t *mesh) {
@@ -850,9 +871,11 @@ _render_draw_shaders_load() {
 		"uniform mat4 view;\n"
 		"uniform mat4 xform;\n"
 		"out vec3 normal;\n"
+		"out vec3 frag_pos;\n"
 		"void main() {\n"
-		"\tnormal = _normal;\n"
-		"\tgl_Position = projection * view * vec4(_pos, 1.0);\n"
+		"\tnormal = normalize(_normal);\n"
+		"\tfrag_pos = vec3(xform * vec4(_pos, 1.0));\t"
+		"\tgl_Position = projection * xform * view * vec4(_pos, 1.0);\n"
 		"}",
 		RENDER_SHADER_VERTEX
 	);
@@ -865,8 +888,13 @@ _render_draw_shaders_load() {
 		"#version 330 core\n"
 		"uniform vec4 color;\n"
 		"in vec3 normal;\n"
+		"in vec3 frag_pos;\n"
 		"void main() {\n"
-		"\tgl_FragColor = color * vec4(normal, 1.0);\n"
+		"\tvec3 light_dir = normalize(frag_pos);\n"
+		"\tfloat ambient_strength = 0.1;\n"
+		"\tfloat diff = max(dot(normal, light_dir), 0.0);\n"
+		"\tvec4 diffuse = vec4(0.8) * (diff + ambient_strength);\n"
+		"\tgl_FragColor = color * diffuse;\n"
 		"}",
 		RENDER_SHADER_FRAGMENT
 	);

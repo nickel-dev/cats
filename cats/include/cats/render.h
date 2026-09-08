@@ -190,6 +190,8 @@ CATS_API render_mesh_t render_mesh_load(const char *path);
 CATS_API void render_mesh_delete(render_mesh_t *mesh);
 CATS_API void render_mesh_push_vertex(render_mesh_t *mesh, render_vertex_t vertex);
 CATS_API void render_mesh_push_index(render_mesh_t *mesh, uint32_t index);
+CATS_API void render_mesh_push_vertices(render_mesh_t *mesh, render_vertex_t *vertices, uint32_t count);
+CATS_API void render_mesh_push_indices(render_mesh_t *mesh, uint32_t *indices, uint32_t count);
 CATS_API bool render_mesh_compile(render_mesh_t *mesh);
 
 CATS_API render_shader_t render_shader_create(const char *source, render_shader_type_t type); // Creates a render_shader using the given GLSL source of a specified type

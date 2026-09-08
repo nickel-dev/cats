@@ -173,6 +173,7 @@ main(int argc, char** argv) {
 		camera_matrix = mat4_rotate(camera_matrix, (vec3f_t) { 0, 1, 0 }, DEG_TO_RAD(camera.rot.y));
 		camera_matrix = mat4_rotate(camera_matrix, (vec3f_t) { 1, 0, 0 }, DEG_TO_RAD(camera.rot.x));
 		render_draw_view_matrix_set(camera_matrix);
+		render_draw_xform_matrix_set(mat4_identity());
 
 		int32_t grid_scale = 20;
 		for (int32_t i = 0; i < grid_scale + 1; ++i) {
